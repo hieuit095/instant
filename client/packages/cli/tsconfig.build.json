@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "rootDir": "src",
+    "sourceMap": true,
+    "skipLibCheck": true, // `unconfig` currently imports a broken type from `@antfu/utils`,
+    "plugins": [
+      {
+        "name": "@effect/language-service",
+      },
+    ],
+    "strictNullChecks": true,
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"],
+}
